@@ -1,0 +1,121 @@
+review,sentiment
+"I love this product, it works perfectly and the quality is excellent.",positive
+"I hate this product, it stopped working and the quality is poor.",negative
+"Great purchase, very useful and worth the money.",positive
+"Very disappointing purchase, not worth the money.",negative
+"Overall, Excellent quality and fast delivery. I am very happy.",positive
+"Overall, Terrible quality and slow delivery. I am unhappy.",negative
+"Overall, The product is easy to use and works as described. I am satisfied.",positive
+"Overall, The product does not work as described.",negative
+"In my experience, Amazing value for money, I would recommend it. I am satisfied.",positive
+"In my experience, Poor value for money, I would not recommend it.",negative
+"In my experience, Very good product, strong performance and reliable. I am satisfied.",positive
+"In my experience, Bad product, weak performance and unreliable.",negative
+"Honestly, Fantastic quality, arrived on time and works well.",positive
+"Honestly, Awful quality, arrived late and does not work well.",negative
+"Honestly, I am satisfied with this purchase. It is better than expected.",positive
+"Honestly, I am dissatisfied with this purchase. It is worse than expected.",negative
+"After using it, The design is nice and the product is comfortable to use.",positive
+"After using it, The design is poor and the product is uncomfortable to use.",negative
+"After using it, Works perfectly, good packaging and excellent service. I would buy it again.",positive
+"After using it, Stopped working, damaged packaging and terrible service.",negative
+Really useful product with great features. I would buy it again.,positive
+Useless product with many problems.,negative
+Good quality for the price. I am happy with it. I would buy it again.,positive
+Bad quality for the price. I regret buying it.,negative
+"Overall, I love this product, it works perfectly and the quality is excellent.",positive
+"Overall, I hate this product, it stopped working and the quality is poor.",negative
+"Overall, Great purchase, very useful and worth the money.",positive
+"Overall, Very disappointing purchase, not worth the money.",negative
+"In my experience, Excellent quality and fast delivery. I am very happy.",positive
+"In my experience, Terrible quality and slow delivery. I am unhappy.",negative
+"In my experience, The product is easy to use and works as described.",positive
+"In my experience, The product does not work as described.",negative
+"Honestly, Amazing value for money, I would recommend it.",positive
+"Honestly, Poor value for money, I would not recommend it.",negative
+"Honestly, Very good product, strong performance and reliable.",positive
+"Honestly, Bad product, weak performance and unreliable.",negative
+"After using it, Fantastic quality, arrived on time and works well. I am satisfied.",positive
+"After using it, Awful quality, arrived late and does not work well.",negative
+"After using it, I am satisfied with this purchase. It is better than expected. I am satisfied.",positive
+"After using it, I am dissatisfied with this purchase. It is worse than expected.",negative
+The design is nice and the product is comfortable to use. I am satisfied.,positive
+The design is poor and the product is uncomfortable to use.,negative
+"Works perfectly, good packaging and excellent service.",positive
+"Stopped working, damaged packaging and terrible service.",negative
+"Overall, Really useful product with great features.",positive
+"Overall, Useless product with many problems.",negative
+"Overall, Good quality for the price. I am happy with it.",positive
+"Overall, Bad quality for the price. I regret buying it.",negative
+"In my experience, I love this product, it works perfectly and the quality is excellent. I would buy it again.",positive
+"In my experience, I hate this product, it stopped working and the quality is poor.",negative
+"In my experience, Great purchase, very useful and worth the money. I would buy it again.",positive
+"In my experience, Very disappointing purchase, not worth the money.",negative
+"Honestly, Excellent quality and fast delivery. I am very happy. I would buy it again.",positive
+"Honestly, Terrible quality and slow delivery. I am unhappy.",negative
+"Honestly, The product is easy to use and works as described.",positive
+"Honestly, The product does not work as described.",negative
+"After using it, Amazing value for money, I would recommend it.",positive
+"After using it, Poor value for money, I would not recommend it.",negative
+"After using it, Very good product, strong performance and reliable.",positive
+"After using it, Bad product, weak performance and unreliable.",negative
+"Fantastic quality, arrived on time and works well.",positive
+"Awful quality, arrived late and does not work well.",negative
+I am satisfied with this purchase. It is better than expected.,positive
+I am dissatisfied with this purchase. It is worse than expected.,negative
+"Overall, The design is nice and the product is comfortable to use.",positive
+"Overall, The design is poor and the product is uncomfortable to use.",negative
+"Overall, Works perfectly, good packaging and excellent service. I am satisfied.",positive
+"Overall, Stopped working, damaged packaging and terrible service.",negative
+"In my experience, Really useful product with great features. I am satisfied.",positive
+"In my experience, Useless product with many problems.",negative
+"In my experience, Good quality for the price. I am happy with it. I am satisfied.",positive
+"In my experience, Bad quality for the price. I regret buying it.",negative
+"Honestly, I love this product, it works perfectly and the quality is excellent.",positive
+"Honestly, I hate this product, it stopped working and the quality is poor.",negative
+"Honestly, Great purchase, very useful and worth the money.",positive
+"Honestly, Very disappointing purchase, not worth the money.",negative
+"After using it, Excellent quality and fast delivery. I am very happy.",positive
+"After using it, Terrible quality and slow delivery. I am unhappy.",negative
+"After using it, The product is easy to use and works as described. I would buy it again.",positive
+"After using it, The product does not work as described.",negative
+"Amazing value for money, I would recommend it. I would buy it again.",positive
+"Poor value for money, I would not recommend it.",negative
+"Very good product, strong performance and reliable. I would buy it again.",positive
+"Bad product, weak performance and unreliable.",negative
+"Overall, Fantastic quality, arrived on time and works well.",positive
+"Overall, Awful quality, arrived late and does not work well.",negative
+"Overall, I am satisfied with this purchase. It is better than expected.",positive
+"Overall, I am dissatisfied with this purchase. It is worse than expected.",negative
+"In my experience, The design is nice and the product is comfortable to use.",positive
+"In my experience, The design is poor and the product is uncomfortable to use.",negative
+"In my experience, Works perfectly, good packaging and excellent service.",positive
+"In my experience, Stopped working, damaged packaging and terrible service.",negative
+"Honestly, Really useful product with great features.",positive
+"Honestly, Useless product with many problems.",negative
+"Honestly, Good quality for the price. I am happy with it.",positive
+"Honestly, Bad quality for the price. I regret buying it.",negative
+"After using it, I love this product, it works perfectly and the quality is excellent. I am satisfied.",positive
+"After using it, I hate this product, it stopped working and the quality is poor.",negative
+"After using it, Great purchase, very useful and worth the money. I am satisfied.",positive
+"After using it, Very disappointing purchase, not worth the money.",negative
+Excellent quality and fast delivery. I am very happy. I am satisfied.,positive
+Terrible quality and slow delivery. I am unhappy.,negative
+The product is easy to use and works as described.,positive
+The product does not work as described.,negative
+"Overall, Amazing value for money, I would recommend it.",positive
+"Overall, Poor value for money, I would not recommend it.",negative
+"Overall, Very good product, strong performance and reliable.",positive
+"Overall, Bad product, weak performance and unreliable.",negative
+"In my experience, Fantastic quality, arrived on time and works well. I would buy it again.",positive
+"In my experience, Awful quality, arrived late and does not work well.",negative
+"In my experience, I am satisfied with this purchase. It is better than expected. I would buy it again.",positive
+"In my experience, I am dissatisfied with this purchase. It is worse than expected.",negative
+"Honestly, The design is nice and the product is comfortable to use. I would buy it again.",positive
+"Honestly, The design is poor and the product is uncomfortable to use.",negative
+"Honestly, Works perfectly, good packaging and excellent service.",positive
+"Honestly, Stopped working, damaged packaging and terrible service.",negative
+"After using it, Really useful product with great features.",positive
+"After using it, Useless product with many problems.",negative
+"After using it, Good quality for the price. I am happy with it.",positive
+"After using it, Bad quality for the price. I regret buying it.",negative
